@@ -1,8 +1,8 @@
 Welcome to the wiki wiki!
 
-* Google Plus: https://plus.google.com/117555491857721525681
+* Google Plus: https://plus.google.com/+DriSiqueira
 * Google Page: https://plus.google.com/100727468312085717745
-* Youtube: https://www.youtube.com/channel/UCKXGoS8RKrs8TfSQJQq-VcQ/ 
+* Youtube: https://www.youtube.com/channel/UCKXGoS8RKrs8TfSQJQq-VcQ/
 * Blogspot: https://drisiqueira.blogspot.com.br/
 * Fan Page: https://www.facebook.com/drisiqueiraoficial
 * Instagram: https://www.instagram.com/dri_siqueira_oficial/
@@ -14,19 +14,18 @@ Welcome to the wiki wiki!
 * Tumblr: https://drisiqueira.tumblr.com/
 * Diigo: https://www.diigo.com/profile/drisiqueira
 * Google Drive: https://drive.google.com/drive/folders/1dbaXdy4ifIyQ4YAxV18POeiVa0VR5neq?usp=sharing
-* Ello: https://ello.co/drisiqueira
 * Evernote: https://www.evernote.com/pub/drisiqueira1987/atualizacoes
-* Flickr: https://www.flickr.com/photos/140009960@N08/40821652415/in/dateposted-public/
+* Flickr: https://www.flickr.com/photos/140009960@N08/
 * GitHub: https://github.com/DriSiqueira/wiki/wiki
 * Instapaper: https://www.instapaper.com/p/drisiqueira
 * Medium: https://medium.com/@drisiqueira1987
-* Onenote: https://1drv.ms/f/s!AsxyQNxvWHQAcdBLp5XMa4x4Q4Y
-* Get Pocket: https://getpocket.com/@drisiqueira
+* OneNote: https://1drv.ms/f/s!AsxyQNxvWHQAcdBLp5XMa4x4Q4Y
+* Pocket: https://getpocket.com/@drisiqueira
 * Weebly: https://drisiqueira.weebly.com/
 * Administradores: http://www.administradores.com.br/u/drisiqueira
 * About.me: https://about.me/drisiqueira
 * Change.org: https://www.change.org/p/todos-passagem-a%C3%A9reas-mais-baratas
-* Colours Lovers: http://www.colourlovers.com/lover/drisiqueira
+* ColoursLovers: http://www.colourlovers.com/lover/drisiqueira
 * Disqus: https://disqus.com/by/drisiqueira/
 * Empreendemia: http://www.empreendemia.com.br/e/dri-siqueira
 * Folkd: http://www.folkd.com/user/DriSiqueira
@@ -42,7 +41,10 @@ Welcome to the wiki wiki!
 * Toodledo: https://www.toodledo.com/public/td5b50bd82eedb1/0/0/list.html
 * Quip: https://drisiqueira.quip.com/Vbe5APDzOaaL
 * Trello: https://trello.com/b/FbcK1vJw/dri-siqueira-news
-* Specificfeed: https://www.specificfeeds.com/user/drisiqueira
+* Specificfeeds: https://www.specificfeeds.com/user/drisiqueira
 * Carbonmade: https://drisiqueira.carbonmade.com/
 * Flipboard: https://flipboard.com/@DriSiqueira
+* Typepad: http://profile.typepad.com/drisiqueira
+* Telegra.ph: https://telegra.ph/Blog-da-Dri-Siqueira-08-27
+
 
